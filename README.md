@@ -1,2 +1,2 @@
-# Python-Exercises-
-This is a compilation of some python exercises and presentation notes done during the Advanced Data Analytics course with BrightLearn
+# Python-Exercises-Machine Learning
+This is a compilation of some python class exercises and presentation notebooks, and class notes done during the Advanced Data Analytics course with Rofhiwa Nemukula, at  BrightLearn Academy from 1 September to 30 November 2026. Presentation notebooks were compiled by me with the purpose of presenting knowledge of particular concepts such as Matplotlib, Encoding in Machine Learning and Feature Selection (as sections of part of peer group of presenters)and some study notes. 
